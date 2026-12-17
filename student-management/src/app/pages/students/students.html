@@ -1,0 +1,15 @@
+<div class="students-container">
+
+  <h1>Our Students</h1>
+
+  <p>Explore our student profiles.</p>
+
+  <div class="student-grid">
+
+    @for (student of allStudents; track student.id) {
+      <app-student-card [student]="student"></app-student-card>
+    }
+
+  </div>
+
+</div>

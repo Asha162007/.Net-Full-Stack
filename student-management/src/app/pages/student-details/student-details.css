@@ -1,0 +1,40 @@
+.details-container {
+  display: flex;
+  justify-content: center;
+  padding: 30px;
+}
+
+.details-card {
+  width: 450px;
+  padding: 30px;
+  text-align: center;
+  background: #f8fafc;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px #00000020;
+}
+
+.details-card img {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.details-card h1 {
+  color: #202c45;
+}
+
+.details-card p {
+  text-align: left;
+  padding: 5px;
+  color: #555;
+}
+
+.details-card button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 6px;
+  cursor: pointer;
+}
