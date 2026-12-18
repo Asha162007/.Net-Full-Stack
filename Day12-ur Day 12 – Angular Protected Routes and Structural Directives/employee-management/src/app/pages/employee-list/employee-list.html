@@ -1,0 +1,53 @@
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">Employee List</h2>
+
+  <button class="btn btn-primary mb-3" (click)="toggleEmployees()">
+    {{ showEmployees ? 'Hide Employees' : 'Show Employees' }}
+  </button>
+
+  <div *ngIf="showEmployees; else hiddenMessage">
+
+    <div class="table-responsive">
+      <table class="table table-bordered table-striped table-hover">
+
+        <thead class="table-dark">
+          <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Phone</th>
+            <th>Department</th>
+            <th>Designation</th>
+            <th>Salary</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <tr *ngFor="let emp of allEmployees">
+            <td>{{ emp.id }}</td>
+            <td>{{ emp.name }}</td>
+            <td>{{ emp.email }}</td>
+            <td>{{ emp.phone }}</td>
+            <td>{{ emp.department }}</td>
+            <td>{{ emp.designation }}</td>
+            <td>₹{{ emp.salary }}</td>
+          </tr>
+        </tbody>
+
+      </table>
+    </div>
+
+  </div>
+
+  <ng-template #hiddenMessage>
+    <div class="alert alert-warning">
+      Employee details are hidden!
+    </div>
+  </ng-template>
+
+  <a routerLink="/admin/dashboard" class="btn btn-secondary mt-3">
+    Back to Dashboard
+  </a>
+
+</div>

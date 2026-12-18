@@ -1,0 +1,9 @@
+.card {
+  max-width: 550px;
+  margin: auto;
+  border-radius: 15px;
+}
+
+h1 {
+  font-weight: bold;
+}
